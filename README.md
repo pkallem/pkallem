@@ -95,85 +95,75 @@ Computer Science · Minor in Data Science
 </tr>
 </table>
 
+
 ## 03 — Professional Certifications
 
 <div align="center">
-
 <table>
-<tr>
-
-<td align="center" width="33%">
-
-<a href="https://www.credly.com/badges/8d993eeb-2267-4f51-8d62-de2e3efb1652/public_url" target="_blank" rel="noopener noreferrer">
-<img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="155" alt="AWS Certified Cloud Practitioner"/>
-</a>
-
-<br/>
-
-**AWS Certified**
-
-**Cloud Practitioner**
-
-<sub>Amazon Web Services</sub>
-
-<br/>
-
-<a href="https://www.credly.com/badges/8d993eeb-2267-4f51-8d62-de2e3efb1652/public_url" target="_blank">
-<img src="https://img.shields.io/badge/Verify_Credential-232F3E?style=flat-square&logo=credly&logoColor=FF9900"/>
-</a>
-
-</td>
-
-<td align="center" width="33%">
-
-<a href="https://www.credly.com/badges/af8a27db-8e77-4576-a8ad-a6cbf764c869/public_url" target="_blank" rel="noopener noreferrer">
-<img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="155" alt="AWS Certified AI Practitioner"/>
-</a>
-
-<br/>
-
-**AWS Certified**
-
-**AI Practitioner**
-
-<sub>Amazon Web Services</sub>
-
-<br/>
-
-<a href="https://www.credly.com/badges/af8a27db-8e77-4576-a8ad-a6cbf764c869/public_url" target="_blank">
-<img src="https://img.shields.io/badge/Verify_Credential-232F3E?style=flat-square&logo=credly&logoColor=FF9900"/>
-</a>
-
-</td>
-
-<td align="center" width="33%">
-
-<a href="https://www.credly.com/badges/39e2130f-ccae-4889-be02-52a346e7cf9d/public_url" target="_blank" rel="noopener noreferrer">
-<img src="https://images.credly.com/images/3d924691-436a-4fb6-b19b-1005ccbb6135/blob" width="155" alt="NVIDIA Certified Associate AI Infrastructure and Operations"/>
-</a>
-
-<br/>
-
-**NVIDIA Certified Associate**
-
-**AI Infrastructure & Operations**
-
-<sub>NVIDIA · NCA-AIIO</sub>
-
-<br/>
-
-<a href="https://www.credly.com/badges/39e2130f-ccae-4889-be02-52a346e7cf9d/public_url" target="_blank">
-<img src="https://img.shields.io/badge/Verify_Credential-232323?style=flat-square&logo=credly&logoColor=76B900"/>
-</a>
-
-</td>
-
-</tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/badges/8d993eeb-2267-4f51-8d62-de2e3efb1652/public_url">
+        <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="155" height="155" alt="AWS Cloud Practitioner"/>
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/badges/af8a27db-8e77-4576-a8ad-a6cbf764c869/public_url">
+        <img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="155" height="155" alt="AWS AI Practitioner"/>
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://www.credly.com/badges/39e2130f-ccae-4889-be02-52a346e7cf9d/public_url">
+        <img src="https://images.credly.com/images/3d924691-436a-4fb6-b19b-1005ccbb6135/blob" width="155" height="155" alt="NVIDIA NCA-AIIO"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <strong>AWS Certified</strong><br/>
+      <strong>Cloud Practitioner</strong>
+    </td>
+    <td align="center" valign="top">
+      <strong>AWS Certified</strong><br/>
+      <strong>AI Practitioner</strong>
+    </td>
+    <td align="center" valign="top">
+      <strong>NVIDIA Certified Associate</strong><br/>
+      <strong>AI Infrastructure &amp; Operations</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <sub>Amazon Web Services</sub>
+    </td>
+    <td align="center">
+      <sub>Amazon Web Services</sub>
+    </td>
+    <td align="center">
+      <sub>NVIDIA · NCA-AIIO</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://www.credly.com/badges/8d993eeb-2267-4f51-8d62-de2e3efb1652/public_url">
+        <img src="https://img.shields.io/badge/Verify_Credential-232F3E?style=flat-square&logo=credly&logoColor=FF9900"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://www.credly.com/badges/af8a27db-8e77-4576-a8ad-a6cbf764c869/public_url">
+        <img src="https://img.shields.io/badge/Verify_Credential-232F3E?style=flat-square&logo=credly&logoColor=FF9900"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://www.credly.com/badges/39e2130f-ccae-4889-be02-52a346e7cf9d/public_url">
+        <img src="https://img.shields.io/badge/Verify_Credential-232323?style=flat-square&logo=credly&logoColor=76B900"/>
+      </a>
+    </td>
+  </tr>
 </table>
 
 <sub>Click any certification badge to verify its credential on Credly.</sub>
-
 </div>
+
 
 ## 04 — Research & Publications
 
